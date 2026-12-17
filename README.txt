@@ -1,0 +1,1 @@
+Netlify-ready portfolio. Upload the extracted folder to Netlify Drop, or connect the folder/repository to Netlify. Replace the LinkedIn placeholder in index.html when your profile is ready.
